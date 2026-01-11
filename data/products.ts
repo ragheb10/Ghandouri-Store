@@ -1,0 +1,152 @@
+import { Product } from '@/types/product'
+
+export const products: Product[] = [
+  {
+    id: '1',
+    name: 'Poterie de Nabeul - Vase Céramique',
+    description: 'Magnifique vase en céramique traditionnelle de Nabeul, décoré à la main avec des motifs géométriques authentiques.',
+    price: 85,
+    image: 'https://images.unsplash.com/photo-1578749556568-bc2c40e3a61e?w=500&h=500&fit=crop',
+    category: 'Poterie',
+    categorySlug: 'poterie',
+    isNew: true,
+    inStock: true,
+    rating: 4.8,
+    reviews: 24
+  },
+  {
+    id: '2',
+    name: 'Tapis Berbère Authentique',
+    description: 'Tapis tissé à la main par des artisans berbères, utilisant des techniques ancestrales et des matériaux naturels.',
+    price: 450,
+    image: 'https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=500&h=500&fit=crop',
+    category: 'Textile',
+    categorySlug: 'textile',
+    inStock: true,
+    rating: 4.9,
+    reviews: 18
+  },
+  {
+    id: '3',
+    name: 'Plateau en Cuivre Gravé',
+    description: 'Plateau en cuivre artisanal avec gravures traditionnelles, parfait pour servir le thé à la menthe.',
+    price: 120,
+    image: 'https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500&h=500&fit=crop',
+    category: 'Métal',
+    categorySlug: 'metal',
+    inStock: true,
+    rating: 4.7,
+    reviews: 31
+  },
+  {
+    id: '4',
+    name: 'Panier en Osier de Zaghouan',
+    description: 'Panier tressé à la main en osier naturel, idéal pour le rangement ou comme décoration.',
+    price: 45,
+    image: 'https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500&h=500&fit=crop',
+    category: 'Vannerie',
+    categorySlug: 'vannerie',
+    isNew: true,
+    inStock: true,
+    rating: 4.6,
+    reviews: 15
+  },
+  {
+    id: '5',
+    name: 'Lanterne en Verre Soufflé',
+    description: 'Lanterne artisanale en verre soufflé, créant une ambiance chaleureuse avec ses motifs colorés.',
+    price: 95,
+    image: 'https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500&h=500&fit=crop',
+    category: 'Verre',
+    categorySlug: 'verre',
+    inStock: true,
+    rating: 4.8,
+    reviews: 22
+  },
+  {
+    id: '6',
+    name: 'Coussin Brodé Traditionnel',
+    description: 'Coussin en tissu brodé à la main avec des motifs traditionnels tunisiens, apportant une touche d\'authenticité.',
+    price: 65,
+    image: 'https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=500&h=500&fit=crop',
+    category: 'Textile',
+    categorySlug: 'textile',
+    inStock: true,
+    rating: 4.5,
+    reviews: 19
+  },
+  {
+    id: '7',
+    name: 'Service à Thé en Céramique',
+    description: 'Service complet pour le thé à la menthe, composé d\'un plateau, théière et verres en céramique de Nabeul.',
+    price: 180,
+    image: 'https://images.unsplash.com/photo-1578749556568-bc2c40e3a61e?w=500&h=500&fit=crop',
+    category: 'Poterie',
+    categorySlug: 'poterie',
+    inStock: true,
+    rating: 4.9,
+    reviews: 28
+  },
+  {
+    id: '8',
+    name: 'Bijou en Argent Massif',
+    description: 'Collier en argent massif avec pendentif traditionnel, fabriqué par un maître bijoutier tunisien.',
+    price: 250,
+    image: 'https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500&h=500&fit=crop',
+    category: 'Bijouterie',
+    categorySlug: 'bijouterie',
+    isNew: true,
+    inStock: true,
+    rating: 5.0,
+    reviews: 12
+  },
+  {
+    id: '9',
+    name: 'Couscoussier en Acier Inoxydable',
+    description: 'Couscoussier traditionnel en acier inoxydable, essentiel pour préparer le couscous authentique.',
+    price: 140,
+    image: 'https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500&h=500&fit=crop',
+    category: 'Métal',
+    categorySlug: 'metal',
+    inStock: true,
+    rating: 4.7,
+    reviews: 20
+  },
+  {
+    id: '10',
+    name: 'Carpette Tunisienne',
+    description: 'Carpette tissée à la main avec des motifs géométriques colorés, apportant chaleur et style à votre intérieur.',
+    price: 320,
+    image: 'https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=500&h=500&fit=crop',
+    category: 'Textile',
+    categorySlug: 'textile',
+    inStock: true,
+    rating: 4.8,
+    reviews: 16
+  },
+  {
+    id: '11',
+    name: 'Vase en Poterie Émaillée',
+    description: 'Vase en poterie émaillée avec motifs bleus et blancs caractéristiques de la région de Nabeul.',
+    price: 75,
+    image: 'https://images.unsplash.com/photo-1578749556568-bc2c40e3a61e?w=500&h=500&fit=crop',
+    category: 'Poterie',
+    categorySlug: 'poterie',
+    inStock: true,
+    rating: 4.6,
+    reviews: 14
+  },
+  {
+    id: '12',
+    name: 'Bracelet en Cuir Tressé',
+    description: 'Bracelet artisanal en cuir tressé avec fermoir en métal, style traditionnel et moderne.',
+    price: 35,
+    image: 'https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500&h=500&fit=crop',
+    category: 'Cuir',
+    categorySlug: 'cuir',
+    isNew: true,
+    inStock: true,
+    rating: 4.4,
+    reviews: 11
+  }
+]
